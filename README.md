@@ -19,7 +19,7 @@
 
 ## 🌐 Meu Portfólio
 
-👉 **[Visitar meu portfólio](https://euferreirasss.github.io/portfolio/)**
+👉 
 
 ---
 
