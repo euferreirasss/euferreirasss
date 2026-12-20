@@ -16,11 +16,6 @@
 
 </p>
 
-
-## 🌐 Meu Portfólio
-
-👉 
-
 ---
 
 ## 📫 Contacto
